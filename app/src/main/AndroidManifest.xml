@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.READ_CALENDAR" />
+    <uses-permission
+        android:name="android.permission.BLUETOOTH"
+        android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <queries>
+        <package android:name="com.spotify.music" />
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="spotify" />
+        </intent>
+    </queries>
+
+    <application
+        android:name=".LiquidGlassApp"
+        android:allowBackup="true"
+        android:icon="@drawable/ic_app_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_app_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.LiquidGlassWidgets">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.LiquidGlassWidgets">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 1. Reloj Liquid Glass -->
+        <receiver
+            android:name=".widgets.ClockWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_clock_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="android.app.action.NEXT_ALARM_CLOCK_CHANGED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="com.liquidglass.widgets.ACTION_CLOCK_TICK" />
+                <action android:name="com.liquidglass.widgets.ACTION_REFRESH_ALL" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_clock_info" />
+        </receiver>
+
+        <!-- 2. Clima Liquid Glass -->
+        <receiver
+            android:name=".widgets.WeatherWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_weather_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="com.liquidglass.widgets.ACTION_REFRESH_WEATHER" />
+                <action android:name="com.liquidglass.widgets.ACTION_REFRESH_ALL" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_weather_info" />
+        </receiver>
+
+        <!-- 3. Calendario Liquid Glass -->
+        <receiver
+            android:name=".widgets.CalendarWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_calendar_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="android.intent.action.PROVIDER_CHANGED" />
+                <action android:name="com.liquidglass.widgets.ACTION_REFRESH_CALENDAR" />
+                <action android:name="com.liquidglass.widgets.ACTION_REFRESH_ALL" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_calendar_info" />
+        </receiver>
+
+        <!-- 4. Reproductor Liquid Glass (Spotify + controles centrados) -->
+        <receiver
+            android:name=".widgets.MediaWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_media_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="com.liquidglass.widgets.ACTION_MEDIA_PLAY_PAUSE" />
+                <action android:name="com.liquidglass.widgets.ACTION_MEDIA_NEXT" />
+                <action android:name="com.liquidglass.widgets.ACTION_MEDIA_PREV" />
+                <action android:name="com.liquidglass.widgets.ACTION_MEDIA_SEEK_BACK" />
+                <action android:name="com.liquidglass.widgets.ACTION_MEDIA_SEEK_FWD" />
+                <action android:name="com.liquidglass.widgets.ACTION_MEDIA_LIKE" />
+                <action android:name="com.liquidglass.widgets.ACTION_MEDIA_SHUFFLE" />
+                <action android:name="com.liquidglass.widgets.ACTION_MEDIA_REPEAT" />
+                <action android:name="com.liquidglass.widgets.ACTION_REFRESH_ALL" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_media_info" />
+        </receiver>
+
+        <!-- 5. Batería de Audífonos Liquid Glass -->
+        <receiver
+            android:name=".widgets.HeadphonesBatteryWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_headphones_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="com.liquidglass.widgets.ACTION_REFRESH_HEADPHONES" />
+                <action android:name="com.liquidglass.widgets.ACTION_REFRESH_ALL" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_headphones_info" />
+        </receiver>
+
+        <!-- 6. Panel Todo en Uno Liquid Glass (Responsive) -->
+        <receiver
+            android:name=".widgets.DashboardWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_dashboard_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="com.liquidglass.widgets.ACTION_MEDIA_PLAY_PAUSE" />
+                <action android:name="com.liquidglass.widgets.ACTION_MEDIA_NEXT" />
+                <action android:name="com.liquidglass.widgets.ACTION_MEDIA_PREV" />
+                <action android:name="com.liquidglass.widgets.ACTION_MEDIA_LIKE" />
+                <action android:name="com.liquidglass.widgets.ACTION_MEDIA_SHUFFLE" />
+                <action android:name="com.liquidglass.widgets.ACTION_REFRESH_DASHBOARD" />
+                <action android:name="com.liquidglass.widgets.ACTION_REFRESH_ALL" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_dashboard_info" />
+        </receiver>
+
+        <!-- Receptor de eventos Bluetooth y batería -->
+        <receiver
+            android:name=".bluetooth.BluetoothBatteryReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.bluetooth.device.action.BATTERY_LEVEL_CHANGED" />
+                <action android:name="android.bluetooth.device.action.ACL_CONNECTED" />
+                <action android:name="android.bluetooth.device.action.ACL_DISCONNECTED" />
+                <action android:name="android.bluetooth.headset.profile.action.CONNECTION_STATE_CHANGED" />
+                <action android:name="android.bluetooth.a2dp.profile.action.CONNECTION_STATE_CHANGED" />
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Listener de sesiones multimedia activas -->
+        <service
+            android:name=".media.MediaNotificationListener"
+            android:exported="true"
+            android:label="@string/media_listener_label"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
+
+    </application>
+
+</manifest>

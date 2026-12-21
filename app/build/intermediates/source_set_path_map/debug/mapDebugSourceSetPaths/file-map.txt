@@ -1,0 +1,58 @@
+com.liquidglass.widgets.app-material-ripple-release-0 /home/antelemat/.gradle/caches/8.13/transforms/0142880d3419712eb280889a41eed200/transformed/material-ripple-release/res
+com.liquidglass.widgets.app-graphics-path-1.0.1-1 /home/antelemat/.gradle/caches/8.13/transforms/068b0c5f7dab9d0f4f4ae78c0fc43a0f/transformed/graphics-path-1.0.1/res
+com.liquidglass.widgets.app-activity-ktx-1.9.3-2 /home/antelemat/.gradle/caches/8.13/transforms/0ebb1ecc75176f6a08aa399f47accacc/transformed/activity-ktx-1.9.3/res
+com.liquidglass.widgets.app-animation-release-3 /home/antelemat/.gradle/caches/8.13/transforms/10132f7385a408274d53d447d1d35a92/transformed/animation-release/res
+com.liquidglass.widgets.app-activity-1.9.3-4 /home/antelemat/.gradle/caches/8.13/transforms/1b69bd1d806a388595e72e07d0a2942f/transformed/activity-1.9.3/res
+com.liquidglass.widgets.app-core-1.15.0-5 /home/antelemat/.gradle/caches/8.13/transforms/205f80e3dc6ac4311d36c8e91bb614f3/transformed/core-1.15.0/res
+com.liquidglass.widgets.app-lifecycle-runtime-release-6 /home/antelemat/.gradle/caches/8.13/transforms/27d7e6164130c2381622241f60a77fa8/transformed/lifecycle-runtime-release/res
+com.liquidglass.widgets.app-annotation-experimental-1.4.1-7 /home/antelemat/.gradle/caches/8.13/transforms/366d7d7dbe4469eb1f95fd98a30ff412/transformed/annotation-experimental-1.4.1/res
+com.liquidglass.widgets.app-ui-tooling-preview-release-8 /home/antelemat/.gradle/caches/8.13/transforms/3e41972a760f0f0364523d1806d98e68/transformed/ui-tooling-preview-release/res
+com.liquidglass.widgets.app-runtime-release-9 /home/antelemat/.gradle/caches/8.13/transforms/414d025e41a6734832a951e325309f59/transformed/runtime-release/res
+com.liquidglass.widgets.app-lifecycle-runtime-ktx-release-10 /home/antelemat/.gradle/caches/8.13/transforms/41bfc2c6ab8163f71c0418c1b178194d/transformed/lifecycle-runtime-ktx-release/res
+com.liquidglass.widgets.app-lifecycle-viewmodel-release-11 /home/antelemat/.gradle/caches/8.13/transforms/46644092bc0b968aa66d1bdab1b27305/transformed/lifecycle-viewmodel-release/res
+com.liquidglass.widgets.app-lifecycle-viewmodel-savedstate-2.8.7-12 /home/antelemat/.gradle/caches/8.13/transforms/4d6ed6e32767d5f4336201edcbf1fd4e/transformed/lifecycle-viewmodel-savedstate-2.8.7/res
+com.liquidglass.widgets.app-room-runtime-2.6.1-13 /home/antelemat/.gradle/caches/8.13/transforms/5079107f96a0a3b2533e214d0e4d84f9/transformed/room-runtime-2.6.1/res
+com.liquidglass.widgets.app-lifecycle-livedata-core-ktx-2.8.7-14 /home/antelemat/.gradle/caches/8.13/transforms/5a14775cb60b17f8cfd97fe13fecfef2/transformed/lifecycle-livedata-core-ktx-2.8.7/res
+com.liquidglass.widgets.app-customview-poolingcontainer-1.0.0-15 /home/antelemat/.gradle/caches/8.13/transforms/5e7f5e3c0170c0625bd584a63d4ae2f3/transformed/customview-poolingcontainer-1.0.0/res
+com.liquidglass.widgets.app-ui-text-release-16 /home/antelemat/.gradle/caches/8.13/transforms/60e05bc61c93bde0ade532e91645ef05/transformed/ui-text-release/res
+com.liquidglass.widgets.app-savedstate-ktx-1.2.1-17 /home/antelemat/.gradle/caches/8.13/transforms/62934969be7d98d8892f90bce9860a15/transformed/savedstate-ktx-1.2.1/res
+com.liquidglass.widgets.app-room-ktx-2.6.1-18 /home/antelemat/.gradle/caches/8.13/transforms/635779fb7e249627d89120aa6bdc6992/transformed/room-ktx-2.6.1/res
+com.liquidglass.widgets.app-lifecycle-service-2.8.7-19 /home/antelemat/.gradle/caches/8.13/transforms/6896a25039bfc07755d81ccb68675818/transformed/lifecycle-service-2.8.7/res
+com.liquidglass.widgets.app-work-runtime-ktx-2.10.0-20 /home/antelemat/.gradle/caches/8.13/transforms/6a52c789229e23061086e0f726924837/transformed/work-runtime-ktx-2.10.0/res
+com.liquidglass.widgets.app-foundation-layout-release-21 /home/antelemat/.gradle/caches/8.13/transforms/764f26395e44baadf4e242d013ef636a/transformed/foundation-layout-release/res
+com.liquidglass.widgets.app-sqlite-2.4.0-22 /home/antelemat/.gradle/caches/8.13/transforms/7b88a147df70e76b0df8a37d766d1be3/transformed/sqlite-2.4.0/res
+com.liquidglass.widgets.app-tracing-1.2.0-23 /home/antelemat/.gradle/caches/8.13/transforms/7c2638e05e796255ef0536dc5239b267/transformed/tracing-1.2.0/res
+com.liquidglass.widgets.app-tracing-ktx-1.2.0-24 /home/antelemat/.gradle/caches/8.13/transforms/7d07ff24791a552ed15c734450ed9a17/transformed/tracing-ktx-1.2.0/res
+com.liquidglass.widgets.app-ui-graphics-release-25 /home/antelemat/.gradle/caches/8.13/transforms/7fa3c9fe0d9b117e6baf0e34f38a624c/transformed/ui-graphics-release/res
+com.liquidglass.widgets.app-ui-release-26 /home/antelemat/.gradle/caches/8.13/transforms/81a14280eedb4ec570ec496755c6dcd9/transformed/ui-release/res
+com.liquidglass.widgets.app-profileinstaller-1.3.1-27 /home/antelemat/.gradle/caches/8.13/transforms/89182e82be5581ff6a25698da1a02eba/transformed/profileinstaller-1.3.1/res
+com.liquidglass.widgets.app-sqlite-framework-2.4.0-28 /home/antelemat/.gradle/caches/8.13/transforms/997d489872ee608be9f753ba63291214/transformed/sqlite-framework-2.4.0/res
+com.liquidglass.widgets.app-emoji2-1.3.0-29 /home/antelemat/.gradle/caches/8.13/transforms/9eac332beddba333135a6aca700d4681/transformed/emoji2-1.3.0/res
+com.liquidglass.widgets.app-lifecycle-viewmodel-ktx-2.8.7-30 /home/antelemat/.gradle/caches/8.13/transforms/a18d662aceacb58db599a802a6351b33/transformed/lifecycle-viewmodel-ktx-2.8.7/res
+com.liquidglass.widgets.app-ui-util-release-31 /home/antelemat/.gradle/caches/8.13/transforms/a2aaeabca7b4819c2da96177c253b2d3/transformed/ui-util-release/res
+com.liquidglass.widgets.app-runtime-saveable-release-32 /home/antelemat/.gradle/caches/8.13/transforms/a9362008e128e9f6cd17e8e8f3aa2b75/transformed/runtime-saveable-release/res
+com.liquidglass.widgets.app-lifecycle-livedata-core-2.8.7-33 /home/antelemat/.gradle/caches/8.13/transforms/aa559f146d4b8bea1f35fb26cee2f635/transformed/lifecycle-livedata-core-2.8.7/res
+com.liquidglass.widgets.app-lifecycle-livedata-2.8.7-34 /home/antelemat/.gradle/caches/8.13/transforms/ab403b0a016a830912b0d1ac921b868a/transformed/lifecycle-livedata-2.8.7/res
+com.liquidglass.widgets.app-lifecycle-process-2.8.7-35 /home/antelemat/.gradle/caches/8.13/transforms/abfa2b87ed0da9ce756c13e5d7ffbc3f/transformed/lifecycle-process-2.8.7/res
+com.liquidglass.widgets.app-material-icons-extended-release-36 /home/antelemat/.gradle/caches/8.13/transforms/ae23b096e4f5f6ff944cdd885b7b39d7/transformed/material-icons-extended-release/res
+com.liquidglass.widgets.app-core-runtime-2.2.0-37 /home/antelemat/.gradle/caches/8.13/transforms/b7403dcc082399f34821955156896a86/transformed/core-runtime-2.2.0/res
+com.liquidglass.widgets.app-activity-compose-1.9.3-38 /home/antelemat/.gradle/caches/8.13/transforms/bbe91c2c35c4a210e496d84a0c86394f/transformed/activity-compose-1.9.3/res
+com.liquidglass.widgets.app-core-ktx-1.15.0-39 /home/antelemat/.gradle/caches/8.13/transforms/bf976930d980faeb86f157911a65a949/transformed/core-ktx-1.15.0/res
+com.liquidglass.widgets.app-ui-unit-release-40 /home/antelemat/.gradle/caches/8.13/transforms/c344412966566db718cee0d2843bca41/transformed/ui-unit-release/res
+com.liquidglass.widgets.app-animation-core-release-41 /home/antelemat/.gradle/caches/8.13/transforms/c78b254b05306a976a056fcf235541a0/transformed/animation-core-release/res
+com.liquidglass.widgets.app-work-runtime-2.10.0-42 /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/res
+com.liquidglass.widgets.app-material-icons-core-release-43 /home/antelemat/.gradle/caches/8.13/transforms/d3b8285419f80346b665cdb53e8404eb/transformed/material-icons-core-release/res
+com.liquidglass.widgets.app-lifecycle-runtime-compose-release-44 /home/antelemat/.gradle/caches/8.13/transforms/dacd7844eb93523e41171b4bc32b9ff0/transformed/lifecycle-runtime-compose-release/res
+com.liquidglass.widgets.app-material3-release-45 /home/antelemat/.gradle/caches/8.13/transforms/e8adf5556641645246a7b8289664917e/transformed/material3-release/res
+com.liquidglass.widgets.app-ui-geometry-release-46 /home/antelemat/.gradle/caches/8.13/transforms/eeff7c1c8bac1f740f4f02624027e7bb/transformed/ui-geometry-release/res
+com.liquidglass.widgets.app-startup-runtime-1.1.1-47 /home/antelemat/.gradle/caches/8.13/transforms/f0c477c4b50c3030e6c0526320396bdc/transformed/startup-runtime-1.1.1/res
+com.liquidglass.widgets.app-savedstate-1.2.1-48 /home/antelemat/.gradle/caches/8.13/transforms/f1c3f70aab313a04b8e05cb9223ff254/transformed/savedstate-1.2.1/res
+com.liquidglass.widgets.app-foundation-release-49 /home/antelemat/.gradle/caches/8.13/transforms/f4762924616eea43673de859ef75e295/transformed/foundation-release/res
+com.liquidglass.widgets.app-pngs-50 /home/antelemat/Documents/App Widgets/app/build/generated/res/pngs/debug
+com.liquidglass.widgets.app-resValues-51 /home/antelemat/Documents/App Widgets/app/build/generated/res/resValues/debug
+com.liquidglass.widgets.app-updated_navigation_xml-52 /home/antelemat/Documents/App Widgets/app/build/generated/updated_navigation_xml/debug
+com.liquidglass.widgets.app-packageDebugResources-53 /home/antelemat/Documents/App Widgets/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.liquidglass.widgets.app-packageDebugResources-54 /home/antelemat/Documents/App Widgets/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.liquidglass.widgets.app-debug-55 /home/antelemat/Documents/App Widgets/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.liquidglass.widgets.app-debug-56 /home/antelemat/Documents/App Widgets/app/src/debug/res
+com.liquidglass.widgets.app-main-57 /home/antelemat/Documents/App Widgets/app/src/main/res

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Liquid Glass Widgets</string>
+    <string name="media_listener_label">Liquid Glass Media Controller</string>
+
+    <string name="widget_clock_name">Liquid Glass • Reloj</string>
+    <string name="widget_clock_desc">Reloj adaptable con efecto cristal líquido, fecha y próxima alarma.</string>
+
+    <string name="widget_weather_name">Liquid Glass • Clima</string>
+    <string name="widget_weather_desc">Temperatura actual, condiciones, mínima/máxima y humedad con vidrio translúcido.</string>
+
+    <string name="widget_calendar_name">Liquid Glass • Calendario</string>
+    <string name="widget_calendar_desc">Próximos eventos del calendario en una tarjeta Liquid Glass adaptable.</string>
+
+    <string name="widget_media_name">Liquid Glass • Reproductor Spotify</string>
+    <string name="widget_media_desc">Carátula centrada en cristal líquido con controles y accesos rápidos de Spotify.</string>
+
+    <string name="widget_headphones_name">Liquid Glass • Batería Audífonos</string>
+    <string name="widget_headphones_desc">Muestra el nivel de batería en vivo de tus audífonos Bluetooth.</string>
+
+    <string name="widget_dashboard_name">Liquid Glass • Todo en Uno</string>
+    <string name="widget_dashboard_desc">Panel adaptable con reloj, clima, calendario, batería de audífonos y reproductor Spotify centrado.</string>
+</resources>

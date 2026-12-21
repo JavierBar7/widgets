@@ -1,0 +1,318 @@
+[
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/drawable_ic_alarm.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/drawable/ic_alarm.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/layout_widget_headphones.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/layout/widget_headphones.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/drawable_ic_spotify.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/drawable/ic_spotify.xml"
+    },
+    {
+        "merged": "com.liquidglass.widgets.app-debug-54:/layout_widget_media.xml.flat",
+        "source": "com.liquidglass.widgets.app-main-56:/layout/widget_media.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/drawable_ic_weather_rain.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/drawable/ic_weather_rain.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/layout_widget_weather_4x2.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/layout/widget_weather_4x2.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/drawable_bg_glass_progress_drawable.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/drawable/bg_glass_progress_drawable.xml"
+    },
+    {
+        "merged": "com.liquidglass.widgets.app-debug-54:/drawable_bg_glass_pill_accent.xml.flat",
+        "source": "com.liquidglass.widgets.app-main-56:/drawable/bg_glass_pill_accent.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/drawable_ic_weather_sun.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/drawable/ic_weather_sun.xml"
+    },
+    {
+        "merged": "com.liquidglass.widgets.app-debug-54:/layout_widget_media_full_art.xml.flat",
+        "source": "com.liquidglass.widgets.app-main-56:/layout/widget_media_full_art.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/drawable_ic_library.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/drawable/ic_library.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/drawable_ic_weather_snow.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/drawable/ic_weather_snow.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/drawable_ic_headphones.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/drawable/ic_headphones.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/drawable_ic_forward_15.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/drawable/ic_forward_15.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/layout_widget_weather_2x2.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/layout/widget_weather_2x2.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/xml_widget_weather_info.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/xml/widget_weather_info.xml"
+    },
+    {
+        "merged": "com.liquidglass.widgets.app-debug-54:/layout_widget_media_2x2.xml.flat",
+        "source": "com.liquidglass.widgets.app-main-56:/layout/widget_media_2x2.xml"
+    },
+    {
+        "merged": "com.liquidglass.widgets.app-debug-54:/layout_widget_dashboard_expanded.xml.flat",
+        "source": "com.liquidglass.widgets.app-main-56:/layout/widget_dashboard_expanded.xml"
+    },
+    {
+        "merged": "com.liquidglass.widgets.app-debug-54:/layout_widget_dashboard_compact.xml.flat",
+        "source": "com.liquidglass.widgets.app-main-56:/layout/widget_dashboard_compact.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/drawable_bg_glass_circle_btn.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/drawable/bg_glass_circle_btn.xml"
+    },
+    {
+        "merged": "com.liquidglass.widgets.app-debug-54:/layout_widget_calendar_month.xml.flat",
+        "source": "com.liquidglass.widgets.app-main-56:/layout/widget_calendar_month.xml"
+    },
+    {
+        "merged": "com.liquidglass.widgets.app-debug-54:/layout_widget_clock_2x2.xml.flat",
+        "source": "com.liquidglass.widgets.app-main-56:/layout/widget_clock_2x2.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/drawable_ic_media_pause.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/drawable/ic_media_pause.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/layout_widget_dashboard_compact.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/layout/widget_dashboard_compact.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/drawable_ic_calendar.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/drawable/ic_calendar.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/layout_widget_media_expanded.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/layout/widget_media_expanded.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/layout_widget_media_full_art.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/layout/widget_media_full_art.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/layout_widget_media_cover_side.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/layout/widget_media_cover_side.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/drawable_ic_repeat.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/drawable/ic_repeat.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/drawable_ic_media_next.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/drawable/ic_media_next.xml"
+    },
+    {
+        "merged": "com.liquidglass.widgets.app-debug-54:/layout_widget_dashboard_2x2.xml.flat",
+        "source": "com.liquidglass.widgets.app-main-56:/layout/widget_dashboard_2x2.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/layout_widget_dashboard_expanded.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/layout/widget_dashboard_expanded.xml"
+    },
+    {
+        "merged": "com.liquidglass.widgets.app-debug-54:/layout_widget_weather.xml.flat",
+        "source": "com.liquidglass.widgets.app-main-56:/layout/widget_weather.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/drawable_ic_heart_filled.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/drawable/ic_heart_filled.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/layout_widget_clock_2x2.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/layout/widget_clock_2x2.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/drawable_bg_glass_pill.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/drawable/bg_glass_pill.xml"
+    },
+    {
+        "merged": "com.liquidglass.widgets.app-debug-54:/layout_widget_media_expanded.xml.flat",
+        "source": "com.liquidglass.widgets.app-main-56:/layout/widget_media_expanded.xml"
+    },
+    {
+        "merged": "com.liquidglass.widgets.app-debug-54:/drawable_bg_glass_subcard.xml.flat",
+        "source": "com.liquidglass.widgets.app-main-56:/drawable/bg_glass_subcard.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/xml_widget_dashboard_info.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/xml/widget_dashboard_info.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/layout_widget_headphones_2x2.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/layout/widget_headphones_2x2.xml"
+    },
+    {
+        "merged": "com.liquidglass.widgets.app-debug-54:/layout_widget_weather_4x2.xml.flat",
+        "source": "com.liquidglass.widgets.app-main-56:/layout/widget_weather_4x2.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/drawable_ic_heart_outline.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/drawable/ic_heart_outline.xml"
+    },
+    {
+        "merged": "com.liquidglass.widgets.app-debug-54:/drawable_bg_glass_btn_ghost.xml.flat",
+        "source": "com.liquidglass.widgets.app-main-56:/drawable/bg_glass_btn_ghost.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/xml_widget_media_info.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/xml/widget_media_info.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/layout_widget_calendar_month.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/layout/widget_calendar_month.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/drawable_ic_weather_partly_cloudy.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/drawable/ic_weather_partly_cloudy.xml"
+    },
+    {
+        "merged": "com.liquidglass.widgets.app-debug-54:/layout_widget_weather_2x2.xml.flat",
+        "source": "com.liquidglass.widgets.app-main-56:/layout/widget_weather_2x2.xml"
+    },
+    {
+        "merged": "com.liquidglass.widgets.app-debug-54:/layout_widget_dashboard_media_top.xml.flat",
+        "source": "com.liquidglass.widgets.app-main-56:/layout/widget_dashboard_media_top.xml"
+    },
+    {
+        "merged": "com.liquidglass.widgets.app-debug-54:/layout_widget_headphones.xml.flat",
+        "source": "com.liquidglass.widgets.app-main-56:/layout/widget_headphones.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/drawable_ic_shuffle.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/drawable/ic_shuffle.xml"
+    },
+    {
+        "merged": "com.liquidglass.widgets.app-debug-54:/layout_widget_clock.xml.flat",
+        "source": "com.liquidglass.widgets.app-main-56:/layout/widget_clock.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/layout_widget_media_2x2.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/layout/widget_media_2x2.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/drawable_ic_weather_storm.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/drawable/ic_weather_storm.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/drawable_ic_media_play.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/drawable/ic_media_play.xml"
+    },
+    {
+        "merged": "com.liquidglass.widgets.app-debug-54:/layout_widget_calendar.xml.flat",
+        "source": "com.liquidglass.widgets.app-main-56:/layout/widget_calendar.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/xml_widget_clock_info.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/xml/widget_clock_info.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/drawable_ic_media_prev.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/drawable/ic_media_prev.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/xml_widget_headphones_info.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/xml/widget_headphones_info.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/drawable_ic_weather_cloud.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/drawable/ic_weather_cloud.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/drawable_ic_search.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/layout_widget_weather.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/layout/widget_weather.xml"
+    },
+    {
+        "merged": "com.liquidglass.widgets.app-debug-54:/drawable_bg_glass_btn_spotify.xml.flat",
+        "source": "com.liquidglass.widgets.app-main-56:/drawable/bg_glass_btn_spotify.xml"
+    },
+    {
+        "merged": "com.liquidglass.widgets.app-debug-54:/drawable_bg_glass_btn_primary.xml.flat",
+        "source": "com.liquidglass.widgets.app-main-56:/drawable/bg_glass_btn_primary.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/layout_widget_dashboard_media_top.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/layout/widget_dashboard_media_top.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/layout_widget_calendar_2x2.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/layout/widget_calendar_2x2.xml"
+    },
+    {
+        "merged": "com.liquidglass.widgets.app-debug-54:/layout_widget_media_cover_side.xml.flat",
+        "source": "com.liquidglass.widgets.app-main-56:/layout/widget_media_cover_side.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/drawable_ic_music_note.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/drawable/ic_music_note.xml"
+    },
+    {
+        "merged": "com.liquidglass.widgets.app-debug-54:/layout_widget_calendar_2x2.xml.flat",
+        "source": "com.liquidglass.widgets.app-main-56:/layout/widget_calendar_2x2.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/xml_widget_calendar_info.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/xml/widget_calendar_info.xml"
+    },
+    {
+        "merged": "com.liquidglass.widgets.app-debug-54:/layout_widget_headphones_2x2.xml.flat",
+        "source": "com.liquidglass.widgets.app-main-56:/layout/widget_headphones_2x2.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/layout_widget_calendar.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/layout/widget_calendar.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/layout_widget_media.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/layout/widget_media.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/drawable_ic_app_launcher.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/drawable/ic_app_launcher.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/drawable_ic_replay_15.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/drawable/ic_replay_15.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/layout_widget_dashboard_2x2.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/layout/widget_dashboard_2x2.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/layout_widget_clock.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/layout/widget_clock.xml"
+    },
+    {
+        "merged": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-debug-54:/drawable_ic_refresh.xml.flat",
+        "source": "/home/antelemat/.gradle/daemon/8.13/com.liquidglass.widgets.app-main-56:/drawable/ic_refresh.xml"
+    },
+    {
+        "merged": "com.liquidglass.widgets.app-debug-54:/drawable_bg_glass_pill_spotify.xml.flat",
+        "source": "com.liquidglass.widgets.app-main-56:/drawable/bg_glass_pill_spotify.xml"
+    },
+    {
+        "merged": "com.liquidglass.widgets.app-debug-54:/drawable_bg_glass_pill_dark.xml.flat",
+        "source": "com.liquidglass.widgets.app-main-56:/drawable/bg_glass_pill_dark.xml"
+    }
+]

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/widget_dashboard_desc"
+    android:initialLayout="@layout/widget_dashboard_expanded"
+    android:minWidth="210dp"
+    android:minHeight="135dp"
+    android:minResizeWidth="160dp"
+    android:minResizeHeight="105dp"
+    android:maxResizeWidth="540dp"
+    android:maxResizeHeight="620dp"
+    android:resizeMode="horizontal|vertical"
+    android:targetCellWidth="4"
+    android:targetCellHeight="3"
+    android:updatePeriodMillis="1800000"
+    android:widgetCategory="home_screen" />

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/widget_headphones_desc"
+    android:initialLayout="@layout/widget_headphones"
+    android:minWidth="160dp"
+    android:minHeight="95dp"
+    android:minResizeWidth="110dp"
+    android:minResizeHeight="75dp"
+    android:maxResizeWidth="540dp"
+    android:maxResizeHeight="480dp"
+    android:resizeMode="horizontal|vertical"
+    android:targetCellWidth="3"
+    android:targetCellHeight="2"
+    android:updatePeriodMillis="1800000"
+    android:widgetCategory="home_screen" />

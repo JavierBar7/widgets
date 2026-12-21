@@ -1,0 +1,655 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.liquidglass.widgets"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:4:5-67
+11-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:5:5-79
+12-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:5:22-76
+13    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+13-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:6:5-81
+13-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:6:22-78
+14    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+14-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:7:5-79
+14-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:7:22-76
+15    <uses-permission android:name="android.permission.READ_CALENDAR" />
+15-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:8:5-72
+15-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:8:22-69
+16    <uses-permission
+16-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:9:5-11:38
+17        android:name="android.permission.BLUETOOTH"
+17-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:10:9-52
+18        android:maxSdkVersion="30" />
+18-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:11:9-35
+19    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+19-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:12:5-76
+19-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:12:22-73
+20    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+20-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:13:5-81
+20-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:13:22-78
+21
+22    <queries>
+22-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:15:5-21:15
+23        <package android:name="com.spotify.music" />
+23-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:16:9-53
+23-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:16:18-50
+24
+25        <intent>
+25-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:17:9-20:18
+26            <action android:name="android.intent.action.VIEW" />
+26-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:18:13-65
+26-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:18:21-62
+27
+28            <data android:scheme="spotify" />
+28-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:19:13-46
+28-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:19:19-43
+29        </intent>
+30    </queries>
+31
+32    <uses-permission android:name="android.permission.WAKE_LOCK" />
+32-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:23:5-68
+32-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:23:22-65
+33    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+33-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:26:5-77
+33-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:26:22-74
+34
+35    <permission
+35-->[androidx.core:core:1.15.0] /home/antelemat/.gradle/caches/8.13/transforms/205f80e3dc6ac4311d36c8e91bb614f3/transformed/core-1.15.0/AndroidManifest.xml:22:5-24:47
+36        android:name="com.liquidglass.widgets.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+36-->[androidx.core:core:1.15.0] /home/antelemat/.gradle/caches/8.13/transforms/205f80e3dc6ac4311d36c8e91bb614f3/transformed/core-1.15.0/AndroidManifest.xml:23:9-81
+37        android:protectionLevel="signature" />
+37-->[androidx.core:core:1.15.0] /home/antelemat/.gradle/caches/8.13/transforms/205f80e3dc6ac4311d36c8e91bb614f3/transformed/core-1.15.0/AndroidManifest.xml:24:9-44
+38
+39    <uses-permission android:name="com.liquidglass.widgets.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+39-->[androidx.core:core:1.15.0] /home/antelemat/.gradle/caches/8.13/transforms/205f80e3dc6ac4311d36c8e91bb614f3/transformed/core-1.15.0/AndroidManifest.xml:26:5-97
+39-->[androidx.core:core:1.15.0] /home/antelemat/.gradle/caches/8.13/transforms/205f80e3dc6ac4311d36c8e91bb614f3/transformed/core-1.15.0/AndroidManifest.xml:26:22-94
+40
+41    <application
+41-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:23:5-173:19
+42        android:name="com.liquidglass.widgets.LiquidGlassApp"
+42-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:24:9-39
+43        android:allowBackup="true"
+43-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:25:9-35
+44        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+44-->[androidx.core:core:1.15.0] /home/antelemat/.gradle/caches/8.13/transforms/205f80e3dc6ac4311d36c8e91bb614f3/transformed/core-1.15.0/AndroidManifest.xml:28:18-86
+45        android:debuggable="true"
+46        android:extractNativeLibs="false"
+47        android:icon="@drawable/ic_app_launcher"
+47-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:26:9-49
+48        android:label="@string/app_name"
+48-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:27:9-41
+49        android:roundIcon="@drawable/ic_app_launcher"
+49-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:28:9-54
+50        android:supportsRtl="true"
+50-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:29:9-35
+51        android:testOnly="true"
+52        android:theme="@style/Theme.LiquidGlassWidgets" >
+52-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:30:9-56
+53        <activity
+53-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:32:9-40:20
+54            android:name="com.liquidglass.widgets.MainActivity"
+54-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:33:13-41
+55            android:exported="true"
+55-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:34:13-36
+56            android:theme="@style/Theme.LiquidGlassWidgets" >
+56-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:35:13-60
+57            <intent-filter>
+57-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:36:13-39:29
+58                <action android:name="android.intent.action.MAIN" />
+58-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:37:17-69
+58-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:37:25-66
+59
+60                <category android:name="android.intent.category.LAUNCHER" />
+60-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:38:17-77
+60-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:38:27-74
+61            </intent-filter>
+62        </activity>
+63
+64        <!-- 1. Reloj Liquid Glass -->
+65        <receiver
+65-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:43:9-58:20
+66            android:name="com.liquidglass.widgets.widgets.ClockWidgetProvider"
+66-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:44:13-56
+67            android:exported="true"
+67-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:45:13-36
+68            android:label="@string/widget_clock_name" >
+68-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:46:13-54
+69            <intent-filter>
+69-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:47:13-54:29
+70                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+70-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:48:17-84
+70-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:48:25-81
+71                <action android:name="android.app.action.NEXT_ALARM_CLOCK_CHANGED" />
+71-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:49:17-86
+71-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:49:25-83
+72                <action android:name="android.intent.action.TIME_SET" />
+72-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:50:17-73
+72-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:50:25-70
+73                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+73-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:51:17-81
+73-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:51:25-78
+74                <action android:name="com.liquidglass.widgets.ACTION_CLOCK_TICK" />
+74-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:52:17-84
+74-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:52:25-81
+75                <action android:name="com.liquidglass.widgets.ACTION_REFRESH_ALL" />
+75-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:53:17-85
+75-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:53:25-82
+76            </intent-filter>
+77
+78            <meta-data
+78-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:55:13-57:61
+79                android:name="android.appwidget.provider"
+79-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:56:17-58
+80                android:resource="@xml/widget_clock_info" />
+80-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:57:17-58
+81        </receiver>
+82
+83        <!-- 2. Clima Liquid Glass -->
+84        <receiver
+84-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:61:9-73:20
+85            android:name="com.liquidglass.widgets.widgets.WeatherWidgetProvider"
+85-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:62:13-58
+86            android:exported="true"
+86-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:63:13-36
+87            android:label="@string/widget_weather_name" >
+87-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:64:13-56
+88            <intent-filter>
+88-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:65:13-69:29
+89                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+89-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:48:17-84
+89-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:48:25-81
+90                <action android:name="com.liquidglass.widgets.ACTION_REFRESH_WEATHER" />
+90-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:67:17-89
+90-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:67:25-86
+91                <action android:name="com.liquidglass.widgets.ACTION_REFRESH_ALL" />
+91-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:53:17-85
+91-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:53:25-82
+92            </intent-filter>
+93
+94            <meta-data
+94-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:55:13-57:61
+95                android:name="android.appwidget.provider"
+95-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:56:17-58
+96                android:resource="@xml/widget_weather_info" />
+96-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:57:17-58
+97        </receiver>
+98
+99        <!-- 3. Calendario Liquid Glass -->
+100        <receiver
+100-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:76:9-89:20
+101            android:name="com.liquidglass.widgets.widgets.CalendarWidgetProvider"
+101-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:77:13-59
+102            android:exported="true"
+102-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:78:13-36
+103            android:label="@string/widget_calendar_name" >
+103-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:79:13-57
+104            <intent-filter>
+104-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:80:13-85:29
+105                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+105-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:48:17-84
+105-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:48:25-81
+106                <action android:name="android.intent.action.PROVIDER_CHANGED" />
+106-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:82:17-81
+106-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:82:25-78
+107                <action android:name="com.liquidglass.widgets.ACTION_REFRESH_CALENDAR" />
+107-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:83:17-90
+107-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:83:25-87
+108                <action android:name="com.liquidglass.widgets.ACTION_REFRESH_ALL" />
+108-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:53:17-85
+108-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:53:25-82
+109            </intent-filter>
+110
+111            <meta-data
+111-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:55:13-57:61
+112                android:name="android.appwidget.provider"
+112-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:56:17-58
+113                android:resource="@xml/widget_calendar_info" />
+113-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:57:17-58
+114        </receiver>
+115
+116        <!-- 4. Reproductor Liquid Glass (Spotify + controles centrados) -->
+117        <receiver
+117-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:92:9-111:20
+118            android:name="com.liquidglass.widgets.widgets.MediaWidgetProvider"
+118-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:93:13-56
+119            android:exported="true"
+119-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:94:13-36
+120            android:label="@string/widget_media_name" >
+120-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:95:13-54
+121            <intent-filter>
+121-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:96:13-107:29
+122                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+122-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:48:17-84
+122-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:48:25-81
+123                <action android:name="com.liquidglass.widgets.ACTION_MEDIA_PLAY_PAUSE" />
+123-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:98:17-90
+123-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:98:25-87
+124                <action android:name="com.liquidglass.widgets.ACTION_MEDIA_NEXT" />
+124-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:99:17-84
+124-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:99:25-81
+125                <action android:name="com.liquidglass.widgets.ACTION_MEDIA_PREV" />
+125-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:100:17-84
+125-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:100:25-81
+126                <action android:name="com.liquidglass.widgets.ACTION_MEDIA_SEEK_BACK" />
+126-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:101:17-89
+126-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:101:25-86
+127                <action android:name="com.liquidglass.widgets.ACTION_MEDIA_SEEK_FWD" />
+127-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:102:17-88
+127-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:102:25-85
+128                <action android:name="com.liquidglass.widgets.ACTION_MEDIA_LIKE" />
+128-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:103:17-84
+128-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:103:25-81
+129                <action android:name="com.liquidglass.widgets.ACTION_MEDIA_SHUFFLE" />
+129-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:104:17-87
+129-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:104:25-84
+130                <action android:name="com.liquidglass.widgets.ACTION_MEDIA_REPEAT" />
+130-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:105:17-86
+130-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:105:25-83
+131                <action android:name="com.liquidglass.widgets.ACTION_REFRESH_ALL" />
+131-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:53:17-85
+131-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:53:25-82
+132            </intent-filter>
+133
+134            <meta-data
+134-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:55:13-57:61
+135                android:name="android.appwidget.provider"
+135-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:56:17-58
+136                android:resource="@xml/widget_media_info" />
+136-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:57:17-58
+137        </receiver>
+138
+139        <!-- 5. Batería de Audífonos Liquid Glass -->
+140        <receiver
+140-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:114:9-126:20
+141            android:name="com.liquidglass.widgets.widgets.HeadphonesBatteryWidgetProvider"
+141-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:115:13-68
+142            android:exported="true"
+142-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:116:13-36
+143            android:label="@string/widget_headphones_name" >
+143-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:117:13-59
+144            <intent-filter>
+144-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:118:13-122:29
+145                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+145-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:48:17-84
+145-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:48:25-81
+146                <action android:name="com.liquidglass.widgets.ACTION_REFRESH_HEADPHONES" />
+146-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:120:17-92
+146-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:120:25-89
+147                <action android:name="com.liquidglass.widgets.ACTION_REFRESH_ALL" />
+147-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:53:17-85
+147-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:53:25-82
+148            </intent-filter>
+149
+150            <meta-data
+150-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:55:13-57:61
+151                android:name="android.appwidget.provider"
+151-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:56:17-58
+152                android:resource="@xml/widget_headphones_info" />
+152-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:57:17-58
+153        </receiver>
+154
+155        <!-- 6. Panel Todo en Uno Liquid Glass (Responsive) -->
+156        <receiver
+156-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:129:9-146:20
+157            android:name="com.liquidglass.widgets.widgets.DashboardWidgetProvider"
+157-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:130:13-60
+158            android:exported="true"
+158-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:131:13-36
+159            android:label="@string/widget_dashboard_name" >
+159-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:132:13-58
+160            <intent-filter>
+160-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:133:13-142:29
+161                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+161-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:48:17-84
+161-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:48:25-81
+162                <action android:name="com.liquidglass.widgets.ACTION_MEDIA_PLAY_PAUSE" />
+162-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:98:17-90
+162-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:98:25-87
+163                <action android:name="com.liquidglass.widgets.ACTION_MEDIA_NEXT" />
+163-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:99:17-84
+163-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:99:25-81
+164                <action android:name="com.liquidglass.widgets.ACTION_MEDIA_PREV" />
+164-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:100:17-84
+164-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:100:25-81
+165                <action android:name="com.liquidglass.widgets.ACTION_MEDIA_LIKE" />
+165-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:103:17-84
+165-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:103:25-81
+166                <action android:name="com.liquidglass.widgets.ACTION_MEDIA_SHUFFLE" />
+166-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:104:17-87
+166-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:104:25-84
+167                <action android:name="com.liquidglass.widgets.ACTION_REFRESH_DASHBOARD" />
+167-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:140:17-91
+167-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:140:25-88
+168                <action android:name="com.liquidglass.widgets.ACTION_REFRESH_ALL" />
+168-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:53:17-85
+168-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:53:25-82
+169            </intent-filter>
+170
+171            <meta-data
+171-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:55:13-57:61
+172                android:name="android.appwidget.provider"
+172-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:56:17-58
+173                android:resource="@xml/widget_dashboard_info" />
+173-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:57:17-58
+174        </receiver>
+175
+176        <!-- Receptor de eventos Bluetooth y batería -->
+177        <receiver
+177-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:149:9-160:20
+178            android:name="com.liquidglass.widgets.bluetooth.BluetoothBatteryReceiver"
+178-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:150:13-63
+179            android:exported="true" >
+179-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:151:13-36
+180            <intent-filter>
+180-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:152:13-159:29
+181                <action android:name="android.bluetooth.device.action.BATTERY_LEVEL_CHANGED" />
+181-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:153:17-96
+181-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:153:25-93
+182                <action android:name="android.bluetooth.device.action.ACL_CONNECTED" />
+182-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:154:17-88
+182-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:154:25-85
+183                <action android:name="android.bluetooth.device.action.ACL_DISCONNECTED" />
+183-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:155:17-91
+183-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:155:25-88
+184                <action android:name="android.bluetooth.headset.profile.action.CONNECTION_STATE_CHANGED" />
+184-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:156:17-108
+184-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:156:25-105
+185                <action android:name="android.bluetooth.a2dp.profile.action.CONNECTION_STATE_CHANGED" />
+185-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:157:17-105
+185-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:157:25-102
+186                <action android:name="android.intent.action.BOOT_COMPLETED" />
+186-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:158:17-79
+186-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:158:25-76
+187            </intent-filter>
+188        </receiver>
+189
+190        <!-- Listener de sesiones multimedia activas -->
+191        <service
+191-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:163:9-171:19
+192            android:name="com.liquidglass.widgets.media.MediaNotificationListener"
+192-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:164:13-60
+193            android:exported="true"
+193-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:165:13-36
+194            android:label="@string/media_listener_label"
+194-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:166:13-57
+195            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE" >
+195-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:167:13-87
+196            <intent-filter>
+196-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:168:13-170:29
+197                <action android:name="android.service.notification.NotificationListenerService" />
+197-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:169:17-99
+197-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:169:25-96
+198            </intent-filter>
+199        </service>
+200
+201        <provider
+201-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:29:9-37:20
+202            android:name="androidx.startup.InitializationProvider"
+202-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:30:13-67
+203            android:authorities="com.liquidglass.widgets.androidx-startup"
+203-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:31:13-68
+204            android:exported="false" >
+204-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:32:13-37
+205            <meta-data
+205-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:34:13-36:52
+206                android:name="androidx.work.WorkManagerInitializer"
+206-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:35:17-68
+207                android:value="androidx.startup" />
+207-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:36:17-49
+208            <meta-data
+208-->[androidx.emoji2:emoji2:1.3.0] /home/antelemat/.gradle/caches/8.13/transforms/9eac332beddba333135a6aca700d4681/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+209                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+209-->[androidx.emoji2:emoji2:1.3.0] /home/antelemat/.gradle/caches/8.13/transforms/9eac332beddba333135a6aca700d4681/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+210                android:value="androidx.startup" />
+210-->[androidx.emoji2:emoji2:1.3.0] /home/antelemat/.gradle/caches/8.13/transforms/9eac332beddba333135a6aca700d4681/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+211            <meta-data
+211-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/antelemat/.gradle/caches/8.13/transforms/abfa2b87ed0da9ce756c13e5d7ffbc3f/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+212                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+212-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/antelemat/.gradle/caches/8.13/transforms/abfa2b87ed0da9ce756c13e5d7ffbc3f/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+213                android:value="androidx.startup" />
+213-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/antelemat/.gradle/caches/8.13/transforms/abfa2b87ed0da9ce756c13e5d7ffbc3f/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+214            <meta-data
+214-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/antelemat/.gradle/caches/8.13/transforms/89182e82be5581ff6a25698da1a02eba/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+215                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+215-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/antelemat/.gradle/caches/8.13/transforms/89182e82be5581ff6a25698da1a02eba/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+216                android:value="androidx.startup" />
+216-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/antelemat/.gradle/caches/8.13/transforms/89182e82be5581ff6a25698da1a02eba/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+217        </provider>
+218
+219        <service
+219-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:39:9-45:35
+220            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+220-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:40:13-88
+221            android:directBootAware="false"
+221-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:41:13-44
+222            android:enabled="@bool/enable_system_alarm_service_default"
+222-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:42:13-72
+223            android:exported="false" />
+223-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:43:13-37
+224        <service
+224-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:46:9-52:35
+225            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+225-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:47:13-84
+226            android:directBootAware="false"
+226-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:48:13-44
+227            android:enabled="@bool/enable_system_job_service_default"
+227-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:49:13-70
+228            android:exported="true"
+228-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:50:13-36
+229            android:permission="android.permission.BIND_JOB_SERVICE" />
+229-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:51:13-69
+230        <service
+230-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:53:9-59:35
+231            android:name="androidx.work.impl.foreground.SystemForegroundService"
+231-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:54:13-81
+232            android:directBootAware="false"
+232-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:55:13-44
+233            android:enabled="@bool/enable_system_foreground_service_default"
+233-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:56:13-77
+234            android:exported="false" />
+234-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:57:13-37
+235
+236        <receiver
+236-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:61:9-66:35
+237            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+237-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:62:13-88
+238            android:directBootAware="false"
+238-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:63:13-44
+239            android:enabled="true"
+239-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:64:13-35
+240            android:exported="false" />
+240-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:65:13-37
+241        <receiver
+241-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:67:9-77:20
+242            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+242-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:68:13-106
+243            android:directBootAware="false"
+243-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:69:13-44
+244            android:enabled="false"
+244-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:70:13-36
+245            android:exported="false" >
+245-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:71:13-37
+246            <intent-filter>
+246-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:73:13-76:29
+247                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+247-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:74:17-87
+247-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:74:25-84
+248                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+248-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:75:17-90
+248-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:75:25-87
+249            </intent-filter>
+250        </receiver>
+251        <receiver
+251-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:78:9-88:20
+252            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+252-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:79:13-104
+253            android:directBootAware="false"
+253-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:80:13-44
+254            android:enabled="false"
+254-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:81:13-36
+255            android:exported="false" >
+255-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:82:13-37
+256            <intent-filter>
+256-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:84:13-87:29
+257                <action android:name="android.intent.action.BATTERY_OKAY" />
+257-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:85:17-77
+257-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:85:25-74
+258                <action android:name="android.intent.action.BATTERY_LOW" />
+258-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:86:17-76
+258-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:86:25-73
+259            </intent-filter>
+260        </receiver>
+261        <receiver
+261-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:89:9-99:20
+262            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+262-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:90:13-104
+263            android:directBootAware="false"
+263-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:91:13-44
+264            android:enabled="false"
+264-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:92:13-36
+265            android:exported="false" >
+265-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:93:13-37
+266            <intent-filter>
+266-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:95:13-98:29
+267                <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+267-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:96:17-83
+267-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:96:25-80
+268                <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+268-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:97:17-82
+268-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:97:25-79
+269            </intent-filter>
+270        </receiver>
+271        <receiver
+271-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:100:9-109:20
+272            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+272-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:101:13-103
+273            android:directBootAware="false"
+273-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:102:13-44
+274            android:enabled="false"
+274-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:103:13-36
+275            android:exported="false" >
+275-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:104:13-37
+276            <intent-filter>
+276-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:106:13-108:29
+277                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+277-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:107:17-79
+277-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:107:25-76
+278            </intent-filter>
+279        </receiver>
+280        <receiver
+280-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:110:9-121:20
+281            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+281-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:111:13-88
+282            android:directBootAware="false"
+282-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:112:13-44
+283            android:enabled="false"
+283-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:113:13-36
+284            android:exported="false" >
+284-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:114:13-37
+285            <intent-filter>
+285-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:116:13-120:29
+286                <action android:name="android.intent.action.BOOT_COMPLETED" />
+286-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:158:17-79
+286-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:158:25-76
+287                <action android:name="android.intent.action.TIME_SET" />
+287-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:50:17-73
+287-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:50:25-70
+288                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+288-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:51:17-81
+288-->/home/antelemat/Documents/App Widgets/app/src/main/AndroidManifest.xml:51:25-78
+289            </intent-filter>
+290        </receiver>
+291        <receiver
+291-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:122:9-131:20
+292            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+292-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:123:13-99
+293            android:directBootAware="false"
+293-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:124:13-44
+294            android:enabled="@bool/enable_system_alarm_service_default"
+294-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:125:13-72
+295            android:exported="false" >
+295-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:126:13-37
+296            <intent-filter>
+296-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:128:13-130:29
+297                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+297-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:129:17-98
+297-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:129:25-95
+298            </intent-filter>
+299        </receiver>
+300        <receiver
+300-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:132:9-142:20
+301            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+301-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:133:13-78
+302            android:directBootAware="false"
+302-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:134:13-44
+303            android:enabled="true"
+303-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:135:13-35
+304            android:exported="true"
+304-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:136:13-36
+305            android:permission="android.permission.DUMP" >
+305-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:137:13-57
+306            <intent-filter>
+306-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:139:13-141:29
+307                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+307-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:140:17-88
+307-->[androidx.work:work-runtime:2.10.0] /home/antelemat/.gradle/caches/8.13/transforms/c8eaef7b326621c382e56f1c50fbde75/transformed/work-runtime-2.10.0/AndroidManifest.xml:140:25-85
+308            </intent-filter>
+309        </receiver>
+310
+311        <service
+311-->[androidx.room:room-runtime:2.6.1] /home/antelemat/.gradle/caches/8.13/transforms/5079107f96a0a3b2533e214d0e4d84f9/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+312            android:name="androidx.room.MultiInstanceInvalidationService"
+312-->[androidx.room:room-runtime:2.6.1] /home/antelemat/.gradle/caches/8.13/transforms/5079107f96a0a3b2533e214d0e4d84f9/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+313            android:directBootAware="true"
+313-->[androidx.room:room-runtime:2.6.1] /home/antelemat/.gradle/caches/8.13/transforms/5079107f96a0a3b2533e214d0e4d84f9/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+314            android:exported="false" />
+314-->[androidx.room:room-runtime:2.6.1] /home/antelemat/.gradle/caches/8.13/transforms/5079107f96a0a3b2533e214d0e4d84f9/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+315
+316        <receiver
+316-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/antelemat/.gradle/caches/8.13/transforms/89182e82be5581ff6a25698da1a02eba/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+317            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+317-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/antelemat/.gradle/caches/8.13/transforms/89182e82be5581ff6a25698da1a02eba/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+318            android:directBootAware="false"
+318-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/antelemat/.gradle/caches/8.13/transforms/89182e82be5581ff6a25698da1a02eba/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+319            android:enabled="true"
+319-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/antelemat/.gradle/caches/8.13/transforms/89182e82be5581ff6a25698da1a02eba/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+320            android:exported="true"
+320-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/antelemat/.gradle/caches/8.13/transforms/89182e82be5581ff6a25698da1a02eba/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+321            android:permission="android.permission.DUMP" >
+321-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/antelemat/.gradle/caches/8.13/transforms/89182e82be5581ff6a25698da1a02eba/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+322            <intent-filter>
+322-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/antelemat/.gradle/caches/8.13/transforms/89182e82be5581ff6a25698da1a02eba/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+323                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+323-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/antelemat/.gradle/caches/8.13/transforms/89182e82be5581ff6a25698da1a02eba/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+323-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/antelemat/.gradle/caches/8.13/transforms/89182e82be5581ff6a25698da1a02eba/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+324            </intent-filter>
+325            <intent-filter>
+325-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/antelemat/.gradle/caches/8.13/transforms/89182e82be5581ff6a25698da1a02eba/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+326                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+326-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/antelemat/.gradle/caches/8.13/transforms/89182e82be5581ff6a25698da1a02eba/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+326-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/antelemat/.gradle/caches/8.13/transforms/89182e82be5581ff6a25698da1a02eba/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+327            </intent-filter>
+328            <intent-filter>
+328-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/antelemat/.gradle/caches/8.13/transforms/89182e82be5581ff6a25698da1a02eba/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+329                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+329-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/antelemat/.gradle/caches/8.13/transforms/89182e82be5581ff6a25698da1a02eba/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+329-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/antelemat/.gradle/caches/8.13/transforms/89182e82be5581ff6a25698da1a02eba/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+330            </intent-filter>
+331            <intent-filter>
+331-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/antelemat/.gradle/caches/8.13/transforms/89182e82be5581ff6a25698da1a02eba/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+332                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+332-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/antelemat/.gradle/caches/8.13/transforms/89182e82be5581ff6a25698da1a02eba/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+332-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/antelemat/.gradle/caches/8.13/transforms/89182e82be5581ff6a25698da1a02eba/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+333            </intent-filter>
+334        </receiver>
+335    </application>
+336
+337</manifest>
